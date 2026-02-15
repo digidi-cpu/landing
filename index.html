@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>DIGIT - Сезон 0 Завершен</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { 
+      margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+      user-select: none; 
+      -webkit-tap-highlight-color: transparent; 
+    }
+
+    body {
+      font-family: 'Exo 2', sans-serif;
+      /* Темный фон с легким красноватым свечением по центру */
+      background: radial-gradient(circle at center, #1a0505 0%, #0a0a1a 100%);
+      color: #ffffff;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 90%;
+      animation: fade-in 1.2s ease-out forwards;
+    }
+
+    /* Бейдж в стиле предыдущего экрана */
+    .season-badge {
+      font-family: 'Orbitron', monospace;
+      font-weight: 900;
+      font-size: 0.9rem;
+      letter-spacing: 0.15em;
+      color: #ff3333;
+      text-transform: uppercase;
+      background: rgba(255, 51, 51, 0.1);
+      border: 1px solid rgba(255, 51, 51, 0.5);
+      padding: 8px 16px;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 25px;
+      box-shadow: 0 0 15px rgba(255, 51, 51, 0.2);
+    }
+
+    /* Огненный заголовок */
+    .title {
+      font-family: 'Orbitron', monospace;
+      font-size: 3.2rem;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      background: linear-gradient(to right, #ff3333, #ff8c00, #ffcc00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 25px rgba(255, 85, 0, 0.4);
+      text-transform: uppercase;
+    }
+
+    .stats {
+      font-size: 1.3rem;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 35px;
+      line-height: 1.5;
+    }
+
+    /* Выделение числа 200 */
+    .stats span {
+      color: #ffcc00;
+      font-weight: 700;
+      font-size: 1.6rem;
+      text-shadow: 0 0 15px rgba(255, 204, 0, 0.5);
+    }
+
+    /* Разделительная линия */
+    .divider {
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(to right, #ff3333, #ff8c00);
+      margin: 0 auto 30px auto;
+      border-radius: 3px;
+      box-shadow: 0 0 10px rgba(255, 51, 51, 0.5);
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: rgba(255, 255, 255, 0.6);
+      line-height: 1.6;
+    }
+
+    .highlight {
+      color: #ff8c00;
+      font-family: 'Orbitron', monospace;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    @keyframes fade-in {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    /* Адаптив под мобильные устройства */
+    @media (max-width: 480px) {
+      .title { font-size: 2.2rem; }
+      .stats { font-size: 1.1rem; }
+      .stats span { font-size: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="season-badge">🏁 СЕЗОН 0 ЗАВЕРШЕН</div>
+    
+    <h1 class="title">МИССИЯ ВЫПОЛНЕНА</h1>
+    
+    <p class="stats">За это время мы раздали более <br><span>200</span> Telegram подарков 🎁</p>
+    
+    <div class="divider"></div>
+    
+    <p class="subtitle">Остаемся на связи.<br>Скоро мы перейдем к <span class="highlight">СЕЗОНУ 1</span> 🔥</p>
+  </div>
+
+</body>
+</html>
